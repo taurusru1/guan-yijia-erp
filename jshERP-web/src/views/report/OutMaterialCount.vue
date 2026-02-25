@@ -167,9 +167,9 @@
           materialParam:'',
           depotId: undefined,
           organizationId: undefined,
-          beginTime: getPrevMonthFormatDate(3),
+          beginTime: '2020-01-01',
           endTime: getFormatDate(),
-          createTimeRange: [moment(getPrevMonthFormatDate(3)), moment(getFormatDate())],
+          createTimeRange: [moment('2020-01-01'), moment(getFormatDate())],
           type: "出库",
         },
         ipagination:{

@@ -50,7 +50,7 @@
 		<dependency>
 			<groupId>mysql</groupId>
 			<artifactId>mysql-connector-java</artifactId>
-			<version>5.1.30</version>
+			<version>8.0.18</version>
 		</dependency>
 		<!--http-->
 		<dependency>
@@ -158,19 +158,19 @@
 				<artifactId>maven-assembly-plugin</artifactId>
 				<version>2.5.1</version>
 				<executions>
-					<execution>
-						<id>make-zip</id>
-						<phase>package</phase>
-						<goals>
-							<goal>single</goal>
-						</goals>
-						<configuration>
-							<descriptors>
-								<descriptor>src/main/assembly/assembly.xml</descriptor>
-							</descriptors>
-							<outputDirectory>./dist</outputDirectory>
-						</configuration>
-					</execution>
+<!--					<execution>-->
+<!--						&lt;!&ndash;<id>make-zip</id>&ndash;&gt;-->
+<!--						<phase>package</phase>-->
+<!--						<goals>-->
+<!--							<goal>single</goal>-->
+<!--						</goals>-->
+<!--						<configuration>-->
+<!--							<descriptors>-->
+<!--								<descriptor>src/main/assembly/assembly.xml</descriptor>-->
+<!--							</descriptors>-->
+<!--							<outputDirectory>./dist</outputDirectory>-->
+<!--						</configuration>-->
+<!--					</execution>-->
 				</executions>
 			</plugin>
 			<plugin>

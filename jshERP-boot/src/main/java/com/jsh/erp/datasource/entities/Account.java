@@ -9,6 +9,7 @@ public class Account {
 
     private String serialNo;
 
+
     private BigDecimal initialAmount;
 
     private BigDecimal currentAmount;
